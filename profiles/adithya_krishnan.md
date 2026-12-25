@@ -1,6 +1,5 @@
 # Adithya Krishnan
 ## Year
-BCA Second Year
 ## Interests
 - Frontend
 - AI/ML
